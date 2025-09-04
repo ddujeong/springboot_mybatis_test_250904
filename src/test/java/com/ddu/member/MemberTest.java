@@ -14,7 +14,7 @@ import com.ddu.member.dto.MemberDto;
 
 @SpringBootTest
 
-// @TestPropertySource(locations = "classpath:application-test-properties")
+// @TestPropertySource(locations = "classpath:application-test.properties")
 // TEST 용으로 사용할 DB가 설정된 설정 파일을 불러옴 -> 연습 DB 로 테스트를 사용 가능
 
 public class MemberTest {
